@@ -58,6 +58,8 @@ _core_dependencies_specific_packages:
     - shadow-utils
     - xz
   Suse:
+    # Without gawk, the busybox-gawk replacement is pulled in, which conflicts with the real gawk some roles need.
+    - gawk
     - iproute2
     - libselinux1
     - python3-selinux
